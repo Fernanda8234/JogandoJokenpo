@@ -70,8 +70,8 @@ public class Jogo {
         if (jogador == computador) {
             System.out.println("* * * Empate * * *");
         } else if ((jogador == 1 && computador == 3) || // Pedra vence tesoura
-                (jogador == 2 && computador == 1) || // Papel vence pedra
-                (jogador == 3 && computador == 2)) { // Tesoura vence papel
+                   (jogador == 2 && computador == 1) || // Papel vence pedra
+                  (jogador == 3 && computador == 2)) { // Tesoura vence papel
             System.out.println("* * * Você venceu * * *");
         } else {
             System.out.println("* * * O computador ganhou * * *");
